@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yazan Murad | Professional Bodybuilding Coach</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Oswald:wght@400;700&family=Permanent+Marker&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Background Particles -->
+    <div class="bg-particles" id="bg-particles">
+        <!-- JS will populate canvas or divs here -->
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">YAZAN <span>MURAD</span></div>
+        <button class="mobile-menu-btn" id="mobile-menu-btn">
+            <i class="fas fa-bars"></i>
+        </button>
+        <nav id="main-nav">
+            <ul>
+                <li><a href="#results">Results</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-bg-grid"></div>
+        
+        <div class="hero-content">
+            <div class="hero-tag">Train <i class="fas fa-arrow-right"></i> Eat <i class="fas fa-arrow-right"></i> Grow</div>
+            <h1>Build Your Dream Physique<br>
+                <span class="highlight-sketch">Step by Step</span><br>
+                With Yazan
+            </h1>
+            <p class="subtitle">Stop guessing. detailed training, nutrition, and lifestyle coaching strategies to help you reach your genetic potential.</p>
+            
+            <div class="hero-cta-group">
+                <a href="#contact" class="hero-btn">Start Training Now</a>
+                <div class="hand-note">
+                    <svg class="hand-arrow" viewBox="0 0 100 100" preserveAspectRatio="none">
+                        <path d="M80,20 C70,50 40,60 20,80" stroke="white" stroke-width="2" fill="none" marker-end="url(#arrowhead)"/>
+                        <defs>
+                            <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+                                <polygon points="0 0, 10 3.5, 0 7" fill="white" />
+                            </marker>
+                        </defs>
+                    </svg>
+                    <span>Real Science.<br>Real Muscle.<br>Real Growth.</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-visuals">
+            <!-- Floating Background Elements -->
+            <div class="float-card card-back-1">
+                <img src="./images/y5.jpeg" alt="Plan">
+            </div>
+            <div class="float-card card-back-2">
+                <img src="./images/y4.jpeg" alt="Diet">
+            </div>
+            
+            <!-- Doodles -->
+            <div class="doodle doodle-spark"><i class="fas fa-dumbbell"></i></div>
+            <div class="doodle doodle-star"><i class="fas fa-trophy"></i></div>
+
+            <!-- Main Slider Container -->
+            <div class="hero-slider-container">
+                <div class="slider-wrapper" id="hero-slider">
+                    <!-- Slides will be injected by JS or manually here -->
+                    <div class="slide active" style="background-image: url('./images/y1.jpeg');"></div>
+                    <div class="slide" style="background-image: url('./images/y2.jpeg');"></div>
+                    <div class="slide" style="background-image: url('./images/y3.jpeg');"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Results Section -->
+    <section id="results">
+        <h2 class="section-title">Client <span style="color: var(--neon-blue);">Results</span></h2>
+        <div class="results-grid" id="results-grid">
+            <!-- Results loaded via JS -->
+        </div>
+    </section>
+
+    <!-- Quote Section -->
+    <section class="quote-section">
+        <div class="quote-container">
+            <blockquote>"The only bad workout is the one that didn't happen. Success starts with self-discipline."</blockquote>
+            <cite>- Yazan Murad</cite>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+        <h2 class="section-title">My <span style="color: var(--neon-purple);">Services</span></h2>
+        <div class="services-grid" id="services-grid">
+            <!-- Services loaded via JS -->
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2 class="section-title">Get In <span style="color: var(--neon-green);">Touch</span></h2>
+        <div class="contact-container">
+            <div class="contact-info">
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <span>yazan.k.e.a.n.h@gmail.com</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <span>+9647829549241</span>
+                </div>
+            </div>
+            <div class="social-links">
+                <a href="https://www.instagram.com/yazan_morad101/" target="_blank" rel="noopener noreferrer">
+  <i class="fab fa-instagram"></i>
+</a>
+                <a href="https://wa.me/9647829549241"><i class="fab fa-whatsapp"></i></a>
+                <a href="mailto:yazan.k.e.a.n.h@gmail.com"><i class="fas fa-envelope"></i></a>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Yazan Murad. All Rights Reserved.</p>
+    </footer>
+
+    <!-- Service Modal -->
+    <div class="modal-overlay" id="service-modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-body">
+                <h3 id="modal-title">Service Title</h3>
+                <p id="modal-desc">Service description goes here.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

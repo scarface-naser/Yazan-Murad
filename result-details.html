@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transformation Story | Yazan Murad</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Oswald:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">YAZAN <span>MURAD</span></div>
+        <nav>
+            <ul>
+                <li><a href="index.html#results">Back to Home</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="details-page">
+        <div id="details-container">
+            <!-- Content loaded via JS -->
+            <p>Loading...</p>
+        </div>
+        <a href="index.html#results" class="back-btn"><i class="fas fa-arrow-left"></i> Back to Results</a>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Yazan Murad. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        // Simple inline script or fetch from main script logic
+        // For simplicity, we can reuse logic or write a small parser here
+        
+        async function loadDetails() {
+            const params = new URLSearchParams(window.location.search);
+            const id = params.get('id');
+            
+            if(!id) {
+                document.getElementById('details-container').innerHTML = '<p>Result not found.</p>';
+                return;
+            }
+
+            try {
+                const response = await fetch('data.json');
+                const data = await response.json();
+                const result = data.results.find(r => r.id === id);
+
+                if (result) {
+                    const container = document.getElementById('details-container');
+                    const afterImages = Array.isArray(result.after) ? result.after : [result.after];
+
+                    container.innerHTML = `
+                        <div class="details-grid">
+                            <div class="details-images-large">
+                                <div>
+                                    <p style="text-align:center; margin-bottom:10px; color:#aaa;">BEFORE</p>
+                                    <img src="${result.before}" alt="Before">
+                                </div>
+                                <div class="result-after-slider">
+                                    <p style="text-align:center; margin-bottom:10px; color:#aaa;">AFTER</p>
+                                    <div class="after-slides">
+                                        ${afterImages.map((img, index) => `
+                                            <img src="${img}" alt="After ${index + 1}" class="after-slide ${index === 0 ? 'active' : ''}">
+                                        `).join('')}
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="details-content">
+                                <h2>${result.name}</h2>
+                                <h4 style="color:var(--neon-blue); margin-bottom:20px;">${result.shortDescription}</h4>
+                                <p>${result.fullDescription}</p>
+                            </div>
+                        </div>
+                    `;
+
+                    // Initialize slider for the after images
+                    if (afterImages.length > 1) {
+                        initDetailsSlider();
+                    }
+                } else {
+                    document.getElementById('details-container').innerHTML = '<p>Result not found.</p>';
+                }
+            } catch (error) {
+                console.error('Error loading details:', error);
+            }
+        }
+        
+        function initDetailsSlider() {
+            const slider = document.querySelector('.result-after-slider');
+            if (!slider) return;
+            
+            const slides = slider.querySelectorAll('.after-slide');
+            if (slides.length <= 1) return;
+
+            let currentIndex = 0;
+            setInterval(() => {
+                slides[currentIndex].classList.remove('active');
+                currentIndex = (currentIndex + 1) % slides.length;
+                slides[currentIndex].classList.add('active');
+            }, 3000);
+        }
+
+        loadDetails();
+    </script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+{
+  "services": [
+    {
+      "id": 1,
+      "title": "Online Coaching",
+      "shortDescription": "Custom workout & nutrition plans tailored to your goals.",
+      "fullDescription": " comprehensive online coaching program that includes a personalized workout plan, customized nutrition strategy, and 24/7 support. We track your progress weekly and adjust the plan to ensure consistent results. Perfect for those who want professional guidance from anywhere in the world.",
+      "icon": "fas fa-laptop"
+    },
+    {
+      "id": 2,
+      "title": "Competition Prep",
+      "shortDescription": "Full contest preparation for bodybuilding athletes.",
+      "fullDescription": "Professional contest prep coaching designed to get you stage-ready. Includes precise macro-nutrient cycles, peaking week strategies, posing practice sessions, and psychological support to handle the pressure of competition.",
+      "icon": "fas fa-trophy"
+    },
+    {
+      "id": 3,
+      "title": "One-on-One Training",
+      "shortDescription": "Intense personal training sessions for maximum hypertrophy.",
+      "fullDescription": "Experience high-intensity training sessions with real-time form correction and motivation. We focus on hypertrophy techniques, progressive overload, and injury prevention to help you build muscle safely and effectively.",
+      "icon": "fas fa-dumbbell"
+    }
+  ],
+  "results": [
+    {
+      "id": "result1",
+      "name": "Walid Issa",
+      "before": "./images/Walled_before.jpeg",
+      "after": ["./images/Walled_after.jpeg"],
+      "shortDescription": "Walid was 30 years old when he started training with me.",
+      "fullDescription": "Walid was 30 years old when he began training with me. He was struggling with excess body fat, poor sleep quality, and a declining mental state caused by weight gain and dissatisfaction with his appearance. The challenge was not only physical—it was deeply connected to his self-confidence and overall mindset.\n\nFrom the very beginning, I understood that Walid needed emotional support just as much as he needed a structured training and nutrition plan. Although his initial goal was simply to lose weight, I prioritized educating him about his body and the transformation process. We covered nutrition fundamentals, sleep optimization, and proper training techniques so he could become an informed and active participant in his journey rather than someone just following instructions.\n\nThrough a well-structured training program, gradual lifestyle adjustments, and continuous psychological support, Walid began rebuilding his confidence even before his physical transformation became visible. Within just three months of starting, the changes were undeniable. We didn’t just reduce body fat—we also built noticeable muscle mass and achieved a more balanced, healthier physique.\n\nThe result was far more than weight loss. It was a complete transformation of his lifestyle, physical health, and mental well-being. Walid’s story proves that true transformation does not begin on the scale—it begins in the mind. When emotional support is combined with science-based programming and consistent execution, powerful and lasting results can be achieved in a relatively short period of time."
+    },
+    {
+  "id": "result2",
+  "name": "Massoud",
+  "before": "./images/Massoud_before.jpeg",
+  "after": ["./images/Massoud_after.jpeg" ,"./images/Massoud_after2.jpeg", "./images/Massoud_after3.jpeg" ],
+  "shortDescription": "Massoud was 16 years old when he decided to start training with me.",
+  "fullDescription": "Massoud was 16 years old when he decided to start training with me. He had a mild spinal curvature caused by prolonged inactivity and lack of movement, and he was also afraid that training might negatively affect his height at such a young age. Due to his age and to avoid creating fear or psychological pressure, I followed a clear principle in my coaching philosophy: nothing is stronger than science.\n\nInstead of informing him directly about the condition, I chose to address it gradually through scientifically based training, using his strong passion and enthusiasm as a positive driving force. We began with carefully planned exercises aimed at improving posture, increasing mobility, and enhancing body awareness, while building strength in a safe and progressive manner appropriate for his stage of growth.\n\nWithout realizing it, Massoud was not only training, but also correcting his spinal alignment and strengthening the supporting muscles, without any negative impact on his natural growth or height. Over time, he developed a balanced, strong, and healthy physique, reaching an exceptional physical level beyond expectations. What began as simple training evolved into a complete success story, proving that science-based coaching, patience, and smart programming can eliminate fear and turn early physical challenges into long-term strength."
+},
+{
+  "id": "result3",
+  "name": "Naif",
+  "before": "./images/Naif_before.jpeg",
+  "after": ["./images/Naif_after.jpeg" ,"./images/Naif_after2.jpeg", "./images/Naif_after3.jpeg"  ,"./images/Naif_after4.jpeg"  ,"./images/Naif_after5.jpeg"    ],
+  "shortDescription": "Naif was 22 years old when he started training with me.",
+  "fullDescription": "Naif was 22 years old when he started training with me. He lives in Germany and is also a close friend of mine. We were always in contact, and he often spoke about his passion for fitness and his dream of achieving a healthy, aesthetic, and athletic physique. Eventually, I convinced him to take the first serious step and join a gym under my remote supervision.\n\nAt the beginning, Naif had absolutely no knowledge about training—literally starting from zero. However, I stood by him and guided him step by step through detailed explanations and regular video calls. Every exercise, every movement pattern, and every adjustment was carefully explained from a distance. It required commitment and patience from both sides.\n\nThrough consistent programming, proper technique education, and disciplined nutrition guidance, Naif began transforming physically and mentally. Month after month, his body developed dramatically—improving muscle size, symmetry, and overall conditioning. The transformation reached a level that even he had never imagined possible.\n\nWhat started as a simple desire to look better evolved into a serious athletic progression, to the point where we began considering his participation in natural bodybuilding competitions. His journey reflects the power of structured coaching, remote accountability, and unwavering commitment."
+},
+{
+  "id": "result4",
+  "name": "Aamer",
+  "before": "./images/Amer_before.jpeg",
+  "after": ["./images/Amer_after.jpeg", "./images/Amer_after2.jpeg" , "./images/Amer_after3.jpeg"  ],
+  "shortDescription": "Aamer was 31 years old when he began training with me despite struggling with excess body fat and lower back problems.",
+  "fullDescription": "Aamer, 31 years old, was not confident in his ability to achieve a healthy and muscular body. He had excess body fat and suffered from lower back problems, which had caused a psychological block that prevented him from exercising normally. His biggest challenge was combining his injury with his desire for transformation, especially at the age of thirty, when he believed achieving a physical transformation would be difficult.\n\nWe started the first month with a warm-up and rehabilitation program for his back injury, focusing on improving mobility and core strength. This approach allowed us to fully manage the injury and turn it into an additional source of motivation for maintaining his health. In the second month, we began regular and intensive muscle training, combined with full adherence to the nutrition and workout plan, while gradually building his confidence.\n\nBy the third month, Aamer experienced remarkable muscle development, increased strength, and improved flexibility, making exercise a natural part of his daily routine. The results were impressive: significant improvement in overall health and self-confidence, a strong and flexible back, and well-defined muscles exceeding his expectations despite his previous injury and the age he once considered challenging for transformation.\n\nAamer’s story demonstrates that patience and proper training planning can turn any physical or psychological challenge into a lasting achievement, and that any injury or mental block can become a powerful driving force for personal growth and improvement."
+}
+
+
+
+      
+  ]
+}
